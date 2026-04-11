@@ -1,7 +1,8 @@
 # Modèle de Score Crédit IFRS 9
 
-> **Simulation pédagogique** — Pipeline complet de modélisation du risque de crédit conforme à la norme IFRS 9,
-> de la préparation des données jusqu'au calcul de l'ECL et à la validation réglementaire.
+**Projet** : Modèle de Score Crédit IFRS 9 — Simulation pédagogique  
+**Résumé** : Pipeline complet IFRS 9 (data prep → modélisation → recalibration → ECL → validation).  
+**Licence** : MIT. Données publiques (Kaggle) — usage pédagogique uniquement.
 
 ---
 
@@ -36,6 +37,8 @@ retail de 307 511 contrats. Il couvre l'ensemble des étapes requises par les st
 
 **Stack :** Python · scikit-learn · statsmodels · pandas · numpy · matplotlib · seaborn · joblib · Parquet
 
+**Résultat clé**: Random Forest recalibré retenu — ECL recalibré = **2.44%** (vs LR brut 49.35%).
+
 ---
 
 ## 2. Contexte réglementaire
@@ -47,6 +50,10 @@ retail de 307 511 contrats. Il couvre l'ensemble des étapes requises par les st
 | **EBA/GL/2017/06** | Définition réglementaire du défaut (art. 178 CRR) |
 | **BCBS Bâle III, art. 178** | Critère défaut : DPD ≥ 90 jours ou improbabilité remboursement |
 | **EBA/GL/2020/06** | Sound practices pour les données de modélisation |
+
+**Références :**
+- IFRS 9 — https://www.ifrs.org ;
+- EBA/GL/2017/16 — https://www.eba.europa.eu
 
 ### Distinctions IFRS 9 vs Bâle III
 
@@ -457,8 +464,7 @@ Siddiqi, N. (2006)        — Credit Risk Scorecards (Wiley)
 
 ## Auteur
 
-Projet personnel — Simulation pédagogique réalisée à des fins de démonstration des compétences
-en modélisation du risque de crédit IFRS 9.
+Alexandra MILLOT
 
 ---
 
